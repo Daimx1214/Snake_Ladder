@@ -1,5 +1,10 @@
 # 🐍 Snake & Ladder — Temple of a Thousand Steps 🪜
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Game](https://img.shields.io/badge/Game-Snake%20%26%20Ladder-green?style=flat-square)
+
+
 > 🎮 A premium, interactive Snake & Ladder experience with animated visuals, multiple game modes, AI opponents, local multiplayer, difficulty levels, and an immersive 3D board view. 
 
 ## ✨ Overview
