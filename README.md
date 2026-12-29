@@ -5,7 +5,7 @@
 ![Game](https://img.shields.io/badge/Game-Snake%20%26%20Ladder-green?style=flat-square)
 
 
-> 🎮 A premium, interactive Snake & Ladder experience with animated visuals, multiple game modes, AI opponents, local multiplayer, difficulty levels, and an immersive 3D board view. 
+> 🎮 An interactive Snake & Ladder experience with animated visuals, multiple game modes, AI opponents, local multiplayer, difficulty levels, and an immersive 3D board view. 
 
 ## ✨ Overview
 
@@ -140,7 +140,6 @@ The board view includes controls for interacting with the 3D perspective while k
 * **JavaScript**
 * **CSS Animations**
 * **Responsive Web Design**
-* **Qwen 3.8-Max 🤖**
 
 The project uses custom HTML/CSS styling, animations, interactive UI components, and browser-based game logic.
 
@@ -155,7 +154,6 @@ snake-ladder/
 ├── README.md
 ```
 
-> The exact project structure may vary depending on the final deployment/version.
 
 ---
 
@@ -164,7 +162,7 @@ snake-ladder/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/daimx1214/your-repository-name.git
+git clone https://github.com/Daimx1214/Snake_Ladder.git
 ```
 
 ### 2. Open the Project
@@ -172,7 +170,7 @@ git clone https://github.com/daimx1214/your-repository-name.git
 Navigate into the project directory:
 
 ```bash
-cd Snake_Game
+cd Snake_Ladder
 ```
 
 ### 3. Run the Game
@@ -207,10 +205,7 @@ http://localhost:5500
 
 ## 🌐 Live Demo
 
-🎮 **Play the Game:**
-[`SNAKE-LADDER`](https://snakes-ladder-ten.vercel.app/)
-
-Replace the placeholder above with your deployed game URL.
+🎮 **Play the game:** https://snakes-ladder-ten.vercel.app
 
 ---
 
@@ -260,12 +255,15 @@ are always welcome!
 
 ---
 
-## 👨‍💻 Author
+## Author / Connect
 
-**Daim Ali**
+**Daim Ali** — Full Stack Developer (React, Node.js, ASP.NET Core, WordPress & SEO)
 
-BS Computer Science Student
-Interested in Software Engineering, .NET Backend Development & Problem Solving.
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- GitHub: https://github.com/Daimx1214
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
 
 ---
 
